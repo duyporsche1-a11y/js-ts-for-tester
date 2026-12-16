@@ -1,0 +1,17 @@
+{
+  "name": "js-ts-for-tester",
+  "version": "1.0.0",
+  "description": "Project for JS-TS 4 tester",
+  "main": "index.js",
+  "scripts": {
+    "info": "node 01-install/info.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "suon_bi_opla",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
